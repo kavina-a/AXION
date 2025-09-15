@@ -12,3 +12,6 @@ wheels/
 # ignore generated runs/results
 results_*/
 *.ipynb_checkpoints/
+
+# ignore generated results
+results_*/
