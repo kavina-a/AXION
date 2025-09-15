@@ -1,0 +1,17 @@
+# requirements.txt - Updated for Gymnasium
+torch>=1.9.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+gymnasium>=0.28.0
+pandas>=1.3.0
+seaborn>=0.11.0
+
+# Optional for additional environments
+gymnasium[atari]
+gymnasium[box2d]
+ale-py>=0.8.0
+
+
+# For data analysis
+scipy>=1.7.0
+scikit-learn>=1.0.0
