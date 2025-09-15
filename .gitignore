@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# ignore generated runs/results
+results_*/
+*.ipynb_checkpoints/
